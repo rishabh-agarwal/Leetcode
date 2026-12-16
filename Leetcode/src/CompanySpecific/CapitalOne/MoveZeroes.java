@@ -1,25 +1,18 @@
 package CompanySpecific.CapitalOne;
 
-import java.util.ArrayList;
-import java.util.List;
-
-public class MoveZeroes {
+class MoveZeroes {
     public void moveZeroes(int[] nums) {
-        List<Integer> list = new ArrayList<>();
+        int pos = 0;
+
         for (int num : nums) {
-            if (num != 0) list.add(num);
+            if (num != 0) {
+                nums[pos++] = num;
+            }
         }
 
-        for (int i = 0; i < nums.length; i++) {
-            nums[i] = i < list.size() ? list.get(i) : 0;
+        while (pos < nums.length) {
+            nums[pos++] = 0;
         }
     }
 
-    public static void main(String[] args) {
-        MoveZeroes moveZeroes = new MoveZeroes();
-        moveZeroes.moveZeroes(new int[]{0,1,0,3,12});
-    }
 }
-
-
-//0,1,0,3,12
