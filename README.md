@@ -1,49 +1,35 @@
-# Leetcode
+<div align="center">
 
-Java solutions to LeetCode problems, written while preparing for coding interviews.
+# 🧠 LeetCode Practice
 
-Solutions are grouped by the company whose interview they were practised for. This is a learning repo, so solutions may be revisited or improved over time.
+**My personal collection of LeetCode solutions, written while preparing for coding interviews.**
 
-## Problems
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
-### Capital One
+</div>
 
-| # | Problem | Solution |
-|---|---------|----------|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | [TwoSum.java](Leetcode/src/CompanySpecific/CapitalOne/TwoSum.java) |
-| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [BestTimeToBuyAndSellStocks.java](Leetcode/src/CompanySpecific/CapitalOne/BestTimeToBuyAndSellStocks.java) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [ContainsDuplicate.java](Leetcode/src/CompanySpecific/CapitalOne/ContainsDuplicate.java) |
-| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | [ValidAnagram.java](Leetcode/src/CompanySpecific/CapitalOne/ValidAnagram.java) |
-| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [MoveZeroes.java](Leetcode/src/CompanySpecific/CapitalOne/MoveZeroes.java) |
+---
 
-## Structure
+## 🎯 About
 
-```
-Leetcode/
-└── src/
-    ├── Main.java                  # Entry point / scratch file
-    └── CompanySpecific/
-        └── CapitalOne/            # One package per company
-```
+This is my practice repo. Every solution here is my own attempt at a LeetCode problem, written in Java as part of interview prep.
 
-Each solution lives in its company folder with a matching package declaration:
+## 🏢 Company-Specific Practice
 
-```java
-package CompanySpecific.CapitalOne;
+Problems are grouped by company under `src/CompanySpecific/`, based on the questions each company is known to ask.
 
-public class TwoSum { ... }
-```
+> [!NOTE]
+> Because practice is organized by company, **the same problem may appear in more than one company folder**. That's intentional: each copy is a fresh attempt.
 
-## Running
+## 🌱 Work in Progress
 
-Open the project in IntelliJ IDEA and run any class with a `main` method, or from the command line:
+This is a learning repo, so solutions may be revisited, refactored or improved over time.
 
-```bash
-cd Leetcode
-javac -d out $(find src -name "*.java")
-java -cp out Main
-```
+---
 
-## Requirements
+<div align="center">
 
-- Java 17 or later
+⭐ *Practice, repeat, improve.*
+
+</div>
