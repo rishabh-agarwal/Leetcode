@@ -1,4 +1,4 @@
-package CompanySpecific.CapitalOne;
+package CompanySpecific.CapitalOne.q1;
 
 class MoveZeroes {
     public void moveZeroes(int[] nums) {
